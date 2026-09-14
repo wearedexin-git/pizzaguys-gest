@@ -168,7 +168,6 @@ export function TableTransferModal({
     !isOffline &&
     !loading &&
     targetId &&
-    !overCapacity &&
     transferLines.length > 0 &&
     (!partial || selectedLineIds.size > 0);
 
@@ -179,11 +178,9 @@ export function TableTransferModal({
         ? "Nessuna riga da spostare"
         : !targetId
           ? "Scegli il tavolo destinazione"
-          : overCapacity
-            ? "Capienza insufficiente sul tavolo scelto"
-            : partial && selectedLineIds.size === 0
-              ? "Seleziona almeno una riga"
-              : ""
+          : partial && selectedLineIds.size === 0
+            ? "Seleziona almeno una riga"
+            : ""
     : "";
 
   return (

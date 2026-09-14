@@ -45,7 +45,7 @@ export function PaymentPad({
   };
 
   return (
-    <div className="flex min-h-0 flex-col gap-2">
+    <div className="flex shrink-0 flex-col gap-2">
       <div className="grid shrink-0 grid-cols-2 gap-2">
         <div className="rounded-lg bg-[hsl(var(--pg-muted))] px-3 py-2 text-center">
           <p className="text-[11px] uppercase tracking-wide text-[hsl(var(--pg-muted-foreground))]">
@@ -62,7 +62,7 @@ export function PaymentPad({
           </p>
         </div>
       </div>
-      <div className="grid min-h-0 flex-1 grid-cols-3 gap-1.5 content-start">
+      <div className="grid shrink-0 grid-cols-3 gap-1.5">
         {KEYS.map((key) => (
           <Button
             key={key}

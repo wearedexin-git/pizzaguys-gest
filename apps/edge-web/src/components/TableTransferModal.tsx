@@ -197,7 +197,6 @@ export function TableTransferModal({
     connected &&
     !loading &&
     targetId &&
-    !overCapacity &&
     (mode === "merge"
       ? mergeSources.length >= 2
       : billLines.length > 0 && (!partial || selectedLineIds.size > 0));

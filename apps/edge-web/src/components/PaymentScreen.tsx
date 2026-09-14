@@ -320,7 +320,7 @@ export function PaymentScreen({
             {showRightColumn && (
               <div className="flex min-h-0 flex-col lg:overflow-y-auto">
                 {showVoucherPad && (
-                  <section className="flex min-h-0 flex-1 flex-col rounded-xl border border-[hsl(var(--pg-border))] p-3">
+                  <section className="flex shrink-0 flex-col rounded-xl border border-[hsl(var(--pg-border))] p-3">
                     <p className="mb-2 shrink-0 text-sm font-medium">Importo buono pasto</p>
                     <div className="mb-2 flex shrink-0 flex-wrap gap-1.5">
                       {presets.map((p) => (
@@ -376,7 +376,7 @@ export function PaymentScreen({
                 )}
 
                 {showCashPad && (
-                  <section className="flex min-h-0 flex-1 flex-col rounded-xl border border-[hsl(var(--pg-border))] p-3">
+                  <section className="flex shrink-0 flex-col rounded-xl border border-[hsl(var(--pg-border))] p-3">
                     <PaymentPad amount={cashAmount} onChange={onCashAmount} total={amount} />
                   </section>
                 )}
